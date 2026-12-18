@@ -20,6 +20,9 @@
       <module name="AuthMicroservice" options="-parameters" />
       <module name="OrderMicroservice" options="-parameters" />
       <module name="PaymentMicroservice" options="-parameters" />
+      <module name="graphql-payments" options="-parameters" />
+      <module name="graphql-payments.main" options="-parameters" />
+      <module name="graphql-payments.test" options="-parameters" />
     </option>
   </component>
 </project>
